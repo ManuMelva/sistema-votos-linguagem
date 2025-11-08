@@ -1,0 +1,17 @@
+{
+  "name": "servico-consumidor",
+  "version": "1.0.0",
+  "description": "Serviço consumidor de votos do Kafka",
+  "main": "consumer.js",
+  "scripts": {
+    "start": "node consumer.js",
+    "dev": "nodemon consumer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "mongodb": "^6.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

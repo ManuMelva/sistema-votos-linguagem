@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Votação em Tempo Real</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Enquete: Linguagem Favorita</h1>
+            <p class="subtitle">Vote na sua linguagem de programação preferida!</p>
+        </header>
+
+        <main>
+            <section class="voting-section">
+                <h2>🗳️ Faça seu voto:</h2>
+                <div class="buttons-container">
+                    <button class="vote-button python" onclick="votar('python')">
+                        🐍 Votar em Python
+                    </button>
+                    <button class="vote-button java" onclick="votar('java')">
+                        ☕ Votar em Java
+                    </button>
+                    <button class="vote-button javascript" onclick="votar('javascript')">
+                        🟨 Votar em JavaScript
+                    </button>
+                </div>
+                <div id="vote-feedback" class="feedback"></div>
+            </section>
+
+            <section class="results-section">
+                <h2>📈 Resultados em Tempo Real:</h2>
+                <div id="loading" class="loading">Carregando resultados...</div>
+                <div id="resultados-formatados" class="results-formatted"></div>
+                <details>
+                    <summary>Ver JSON bruto</summary>
+                    <pre id="json-resultados" class="json-output">Aguardando dados...</pre>
+                </details>
+            </section>
+        </main>
+
+        <footer>
+            <p>🔄 Atualizando a cada 2 segundos</p>
+            <p class="tech-stack">Node.js • Kafka • MongoDB</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
